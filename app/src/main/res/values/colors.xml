@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="login_btn_text">#DB3091</color>
+    <color name="login_btn_bg">#00FFFFFF</color>
+    <color name="border">#676767</color>
+    <color name="material_grey_50">#fffafafa</color>
+    <color name="background_material_light">@color/material_grey_50</color>
+
+</resources>
